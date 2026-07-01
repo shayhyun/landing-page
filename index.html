@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Shayenne Almeida</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:#f4f4f4;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#0b4436;
+            color:white;
+            text-align:center;
+            padding:40px 20px;
+        }
+
+        header img{
+            width:180px;
+            height:180px;
+            border-radius:50%;
+            object-fit:cover;
+            border:5px solid white;
+            margin:20px 0;
+        }
+
+        nav{
+            background:#09792a;
+            position:sticky;
+            top:0;
+        }
+
+        nav ul{
+            display:flex;
+            justify-content:center;
+            list-style:none;
+            flex-wrap:wrap;
+        }
+
+        nav li{
+            margin:15px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#ffeb3b;
+        }
+
+        main{
+            max-width:1100px;
+            margin:auto;
+            padding:30px;
+        }
+
+        section{
+            background:white;
+            margin-bottom:25px;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 3px 8px rgba(0,0,0,.15);
+        }
+
+        h2{
+            color:#0b4436;
+            margin-bottom:15px;
+        }
+
+        ul{
+            margin-left:20px;
+        }
+
+        .projetos{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        article{
+            flex:1;
+            min-width:280px;
+            background:#f8f8f8;
+            padding:20px;
+            border-radius:8px;
+            border-left:5px solid #0b4436;
+        }
+
+        aside{
+            background:#e8eaf6;
+            padding:25px;
+            border-radius:10px;
+            margin-bottom:20px;
+        }
+
+        aside ul{
+            list-style:none;
+        }
+
+        aside li{
+            margin:10px 0;
+        }
+
+        aside a{
+            color:#0614df;
+            text-decoration:none;
+        }
+
+        aside a:hover{
+            text-decoration:underline;
+        }
+
+        footer{
+            background:#0b4436;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        @media(max-width:768px){
+
+            header img{
+                width:140px;
+                height:140px;
+            }
+
+            nav ul{
+                flex-direction:column;
+                align-items:center;
+            }
+
+            .projetos{
+                flex-direction:column;
+            }
+
+            main{
+                padding:15px;
+            }
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+<header>
+
+    <h1>Shayenne Almeida</h1>
+
+    <p>Estudante de Análise e Desenvolvimento de Sistemas e apaixonada por tecnologia.</p>
+
+    <img src="images/foto.jpg.jpeg" alt="Foto de Shayenne">
+
+</header>
+
+<nav>
+
+    <ul>
+        <li><a href="#sobre">Sobre Mim</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#extras">Extras</a></li>
+    </ul>
+
+</nav>
+
+<main>
+
+<section id="sobre">
+
+<h2>Sobre Mim</h2>
+
+<p>
+Meu nome é Shayenne Almeida, sou estudante de Análise e Desenvolvimento de Sistemas.
+Tenho interesse nas áreas de desenvolvimento web, programação e inteligência artificial.
+Estou sempre buscando aprender novas tecnologias para evoluir profissionalmente e criar soluções criativas.
+</p>
+
+</section>
+
+<section id="habilidades">
+
+<h2>Habilidades</h2>
+
+<ul>
+    <li>HTML5</li>
+    <li>CSS3</li>
+    <li>JavaScript (Básico)</li>
+    <li>C#</li>
+    <li>Git e GitHub</li>
+    <li>Lógica de Programação</li>
+    <li>Banco de Dados SQL</li>
+</ul>
+
+</section>
+
+<section id="projetos">
+
+<h2>Projetos</h2>
+
+<div class="projetos">
+
+<article>
+
+<h3>Portfólio Pessoal</h3>
+
+<p>
+Desenvolvimento de um site responsivo para apresentar minhas habilidades,
+projetos e informações profissionais utilizando HTML e CSS.
+</p>
+
+</article>
+
+<article>
+
+<h3>Sistema de Cadastro</h3>
+
+<p>
+Projeto acadêmico para cadastro de clientes utilizando C#, banco de dados SQL
+e interface simples para gerenciamento das informações.
+</p>
+
+</article>
+
+</div>
+
+</section>
+
+<aside id="extras">
+
+<h2>Curiosidades</h2>
+
+<ul>
+<li>🎮 Gosto de jogos e animes</li>
+<li>📚 Estou estudando programação e desenvolvimento web</li>
+<li>
+💻 GitHub:
+<a href="https://github.com/shayhyun"
+target="_blank"
+rel="noopener noreferrer">
+Meu GitHub
+</a>
+</li>
+
+<li>
+💼 LinkedIn:
+<a href="https://www.linkedin.com/in/shayenne-almeida-b39425212/"
+target="_blank"
+rel="noopener noreferrer">
+Meu LinkedIn
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+</main>
+
+<footer>
+
+<p>E-mail: shayennealmeida@gmail.com</p>
+
+<p>© 2026 Shayenne Almeida - Todos os direitos reservados.</p>
+
+</footer>
+
+</body>
+</html>
